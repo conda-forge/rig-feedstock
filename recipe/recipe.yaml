@@ -21,9 +21,9 @@ build:
       # build main app and generate license data
       - cargo auditable install --path=. --root=($prefix) --no-track --locked --bins
       - cargo-bundle-licenses --format=yaml --output=THIRDPARTY.yml
-      # copy shell completion files
       - mkdir ($prefix)/share/bash-completion/completions ($prefix)/share/fish/vendor_completions.d ($prefix)/share/zsh/site-functions
-      - let out_dir = glob target/*/release/build/rig-*/out | first
+      # copy shell completion files
+      - let out_dir = glob target/*/release/build/rig/*/out/rig.bash | first | path dirname
       - cp ($out_dir)/rig.bash ($prefix)/share/bash-completion/completions/rig
       - cp ($out_dir)/rig.fish ($prefix)/share/fish/vendor_completions.d/rig.fish
       - cp ($out_dir)/_rig     ($prefix)/share/zsh/site-functions/_rig
