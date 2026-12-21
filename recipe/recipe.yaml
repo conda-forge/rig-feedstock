@@ -1,5 +1,5 @@
 context:
-  version: "0.12.0"
+  version: "0.12.1"
 
 package:
   name: rig
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://github.com/r-lib/rig/archive/refs/tags/v${{ version }}.tar.gz
-  sha256: 4b9b035e118b7dacda29553278a75e42184e0646570f9798505d66cfbf07f7c2
+  sha256: e172c85dde5ea18c61430a42e7ba83f33ef7b62716703aebf0d03be5ff213ec5
 
 build:
   number: 0
